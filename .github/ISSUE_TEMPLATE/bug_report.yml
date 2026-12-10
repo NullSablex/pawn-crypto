@@ -42,3 +42,19 @@ body:
       label: Relevant diagnostics
       description: Remove secrets and unrelated server information.
       render: text
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of the plugin it is about.
+      options:
+        - "Password hashing (Argon2id, bcrypt)"
+        - "HMAC"
+        - "Hashing (SHA)"
+        - "Encoding (hex, base64)"
+        - "Pawn API (include, natives)"
+        - "Build and tooling (xtask)"
+        - "Not sure / general"
+    validations:
+      required: false
